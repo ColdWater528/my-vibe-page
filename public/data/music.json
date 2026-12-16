@@ -1,19 +1,5 @@
 [
   {
-    "name": "牵丝戏",
-    "artist": "无人区/吉泽树",
-    "album": "牵丝戏",
-    "cover": "http://p3.music.126.net/WRuVRSHYWLYo8JXMD5Z6ig==/109951173820820627.jpg",
-    "url": "https://music.163.com/song?id=3425671384"
-  },
-  {
-    "name": "没关系[prod.Musi]",
-    "artist": "MISTERK",
-    "album": "恋爱游戏//ギャルゲーム",
-    "cover": "http://p3.music.126.net/tCMCozG1Iljjsie1y0jlrQ==/109951169416053441.jpg",
-    "url": "https://music.163.com/song?id=2136208802"
-  },
-  {
     "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
     "artist": "Don Toliver/Tame Impala/FKA twigs",
     "album": "NITROUS",
@@ -42,6 +28,13 @@
     "url": "https://music.163.com/song?id=3437914341"
   },
   {
+    "name": "牵丝戏",
+    "artist": "无人区/吉泽树",
+    "album": "牵丝戏",
+    "cover": "http://p4.music.126.net/WRuVRSHYWLYo8JXMD5Z6ig==/109951173820820627.jpg",
+    "url": "https://music.163.com/song?id=3425671384"
+  },
+  {
     "name": "简单的",
     "artist": "张方钊/KenRobb",
     "album": "钱专",
@@ -49,24 +42,31 @@
     "url": "https://music.163.com/song?id=2740498686"
   },
   {
-    "name": "爱",
-    "artist": "MISTERK",
-    "album": "爱",
-    "cover": "http://p3.music.126.net/eWclqnq3qdsvnFXPZGq93g==/109951168284931500.jpg",
-    "url": "https://music.163.com/song?id=2143105295"
+    "name": "Wyclef Jean",
+    "artist": "Young Thug",
+    "album": "JEFFERY",
+    "cover": "http://p4.music.126.net/AjJsfyq3rsIjbrdMi398Ww==/109951168110455971.jpg",
+    "url": "https://music.163.com/song?id=427373950"
   },
   {
-    "name": "在意",
-    "artist": "Tphunk/MISTERK/FANNY",
-    "album": "在意 - Single",
-    "cover": "http://p4.music.126.net/09jy5zL18CQDhgJx3kxx2A==/109951168656693656.jpg",
-    "url": "https://music.163.com/song?id=2052879853"
+    "name": "差点忘记",
+    "artist": "卡力老虎/Vansdaddy",
+    "album": "差点忘记",
+    "cover": "http://p3.music.126.net/qOZAacglMNMZKEYccMKU4A==/109951174441580925.jpg",
+    "url": "https://music.163.com/song?id=3472148206"
   },
   {
-    "name": "最好的我",
-    "artist": "房祖名/龚芝怡",
-    "album": "乱",
-    "cover": "http://p3.music.126.net/5iM3nVTJHpAPJetxLiIdig==/109951169664174099.jpg",
-    "url": "https://music.163.com/song?id=82532"
+    "name": "MSG (feat. SZA)",
+    "artist": "Don Toliver/SZA",
+    "album": "NITROUS",
+    "cover": "http://p3.music.126.net/JEx9t9rOxYPZEMsYg0k1pw==/109951174398183304.jpg",
+    "url": "https://music.163.com/song?id=3469184328"
+  },
+  {
+    "name": "2 MUCH $ (feat. THE-DREAM)",
+    "artist": "Don Toliver/The-Dream",
+    "album": "NITROUS",
+    "cover": "http://p3.music.126.net/JEx9t9rOxYPZEMsYg0k1pw==/109951174398183304.jpg",
+    "url": "https://music.163.com/song?id=3469183481"
   }
 ]
